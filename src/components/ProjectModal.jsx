@@ -29,7 +29,7 @@ export function ProjectModal({ project, onClose }) {
           <div className="flex gap-2"><span className="size-3 rounded-full bg-red-400" /><span className="size-3 rounded-full bg-amber-400" /><span className="size-3 rounded-full bg-emerald-400" /></div>
           <span className="min-w-0 flex-1 truncate text-xs font-semibold text-slate-400">{project.url}</span>
           <a href={project.url} target="_blank" rel="noreferrer" className="inline-flex min-h-9 items-center gap-2 rounded-xl bg-white/10 px-3 text-xs font-bold transition hover:bg-white/15">
-            Abrir sitio <ExternalLink size={14} />
+            Ver página <ExternalLink size={14} />
           </a>
           <button type="button" onClick={onClose} className="grid size-9 place-items-center rounded-xl bg-white/10 transition hover:bg-white/15" aria-label="Cerrar">
             <X size={18} />

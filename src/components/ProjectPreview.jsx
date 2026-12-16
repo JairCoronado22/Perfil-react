@@ -86,27 +86,28 @@ function JholviPreview() {
   )
 }
 
-function ValCarePreview() {
+function BarretoPreview() {
   return (
-    <div className="h-full bg-[#f3f7ff] p-4">
+    <div className="h-full bg-[#f3f6f7] p-4">
       <div className="mb-4 flex items-center justify-between">
-        <div className="flex items-center gap-2"><span className="grid size-7 place-items-center rounded-lg bg-[#3b82f6] text-xs font-bold text-white">+</span><span className="h-2 w-16 rounded-full bg-[#1e3a8a]" /></div>
-        <div className="flex gap-2"><span className="h-6 w-14 rounded-lg bg-white shadow" /><span className="size-6 rounded-full bg-[#dbeafe]" /></div>
+        <div className="flex items-center gap-2"><span className="grid size-7 place-items-center rounded-lg bg-[#147b83] text-[9px] font-bold text-white">DB</span><span className="text-[9px] font-bold text-[#183f48]">Dr. Barreto · Endodoncia</span></div>
+        <div className="flex gap-1.5">{['Tratamientos', 'Casos', 'Galería'].map((item) => <span key={item} className="rounded-md bg-white px-2 py-1.5 text-[7px] font-semibold text-[#42616a] shadow-sm">{item}</span>)}</div>
       </div>
-      <div className="grid grid-cols-[.72fr_1.28fr] gap-3">
-        <div className="rounded-2xl bg-[#10274d] p-3">
-          {[0,1,2,3].map((item) => <span key={item} className={`mb-2 block h-6 rounded-lg ${item === 0 ? 'bg-[#3b82f6]' : 'bg-white/[0.08]'}`} />)}
+      <div className="grid grid-cols-[1fr_.85fr] gap-3">
+        <div className="flex flex-col justify-center rounded-2xl bg-[#123b46] p-4">
+          <span className="mb-2 text-[7px] font-bold uppercase tracking-wider text-[#7bd0c8]">Endodoncia especializada</span>
+          <span className="text-sm font-extrabold leading-tight text-white">Cuidamos la salud de tu sonrisa</span>
+          <span className="mt-2 text-[8px] leading-4 text-white/70">Tratamientos y atención personalizada para cada caso.</span>
+          <span className="mt-3 inline-flex w-fit rounded-lg bg-[#22a89a] px-3 py-2 text-[8px] font-bold text-white">Consultar por WhatsApp</span>
         </div>
-        <div>
-          <div className="grid grid-cols-2 gap-2">
-            <div className="rounded-xl bg-white p-3 shadow-sm"><span className="block h-2 w-12 rounded-full bg-[#93c5fd]" /><span className="mt-2 block h-5 w-16 rounded-full bg-[#1e3a8a]" /></div>
-            <div className="rounded-xl bg-white p-3 shadow-sm"><span className="block h-2 w-12 rounded-full bg-[#a7f3d0]" /><span className="mt-2 block h-5 w-16 rounded-full bg-[#065f46]" /></div>
+        <div className="grid grid-cols-2 gap-2">
+          {['Tratamientos', 'Casos clínicos', 'Galería', 'Cursos'].map((item, index) => (
+            <div key={item} className="flex flex-col justify-end rounded-xl bg-white p-2 shadow-sm">
+              <span className={`mb-2 block h-14 rounded-lg ${index % 2 ? 'bg-gradient-to-br from-[#d8e6e5] to-[#9dc8c2]' : 'bg-gradient-to-br from-[#d9e3e5] to-[#91b2ba]'}`} />
+              <span className="text-[7px] font-semibold text-[#36545a]">{item}</span>
+            </div>
+          ))}
           </div>
-          <div className="mt-2 rounded-2xl bg-white p-3 shadow-sm">
-            <span className="mb-3 block h-2 w-24 rounded-full bg-[#94a3b8]" />
-            {[0,1,2].map((item) => <div key={item} className="mb-2 flex items-center gap-2"><span className="size-6 rounded-full bg-[#dbeafe]" /><span className="h-2 flex-1 rounded-full bg-[#e2e8f0]" /><span className="h-5 w-12 rounded-lg bg-[#eff6ff]" /></div>)}
-          </div>
-        </div>
       </div>
     </div>
   )
@@ -119,7 +120,7 @@ export function ProjectPreview({ project }) {
       <div className="h-[260px] sm:h-[300px]">
         {project.id === 'karen' && <KarenPreview />}
         {project.id === 'jholvi' && <JholviPreview />}
-        {project.id === 'valcare' && <ValCarePreview />}
+        {project.id === 'barreto' && <BarretoPreview />}
       </div>
     </div>
   )

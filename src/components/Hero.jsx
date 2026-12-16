@@ -17,9 +17,11 @@ export function Hero() {
             <Code2 size={16} /> Desarrollador frontend
           </p>
 
-          <h1 className="font-display text-[clamp(3.3rem,8vw,7rem)] font-extrabold leading-[0.94] tracking-[-0.065em] text-slate-950 dark:text-white">
-            Desarrollo interfaces web{' '}
-            <span className="gradient-text">claras y funcionales.</span>
+          <h1 className="font-display max-w-[16ch] text-[clamp(2.5rem,4.7vw,4.25rem)] font-extrabold leading-[1.18] tracking-[-0.05em] text-slate-950 dark:text-white">
+            <span className="block">Desarrollo de</span>
+            <span className="block">interfaces web</span>
+            <span className="gradient-text block">claras y</span>
+            <span className="gradient-text block">funcionales.</span>
           </h1>
 
           <p className="text-muted mt-7 max-w-2xl text-lg leading-8 sm:text-xl">
@@ -91,7 +93,7 @@ export function Hero() {
                 </div>
 
                 <div className="mt-6 flex items-center gap-3 rounded-2xl border border-brand-400/20 bg-brand-400/10 p-4">
-                  <span className="grid size-11 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-cyan-400 text-white"><Code2 size={20} /></span>
+                  <span className="grid size-11 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-cyan-400 font-display text-sm font-extrabold tracking-[-0.08em] text-white">JC</span>
                   <div>
                     <strong className="block text-white">Jair Coronado</strong>
                     <span className="text-sm text-slate-400">Ingeniería de Software · 9.º ciclo</span>

@@ -13,8 +13,8 @@ const cards = [
   {
     icon: BriefcaseBusiness,
     title: 'Experiencia',
-    value: 'Proyectos reales y freelance',
-    note: 'Landing pages, plataformas web e interfaces responsivas',
+    value: 'Proyectos para profesionales',
+    note: 'Sitios informativos, responsivos y multipágina',
   },
   {
     icon: Languages,
@@ -31,8 +31,8 @@ export function About() {
         <Reveal>
           <SectionHeading
             eyebrow="Sobre mí"
-            title="Desarrollo frontend enfocado en interfaces útiles."
-            description="Me interesa crear sitios claros, adaptables y fáciles de recorrer. En mis proyectos trabajo la estructura, los componentes y los detalles de interacción para que la experiencia sea consistente en distintos dispositivos."
+            title="Estudio Ingeniería de Software y me enfoco en frontend."
+            description="Actualmente curso el noveno ciclo en la Universidad Tecnológica del Perú. Me gusta convertir diseños y necesidades de un negocio en sitios web claros, adaptables y fáciles de usar."
           />
         </Reveal>
 
@@ -43,15 +43,15 @@ export function About() {
                 <Target size={23} />
               </span>
               <div>
-                <p className="mb-1 text-sm font-bold text-brand-600 dark:text-cyan-300">Objetivo profesional</p>
+                <p className="mb-1 text-sm font-bold text-brand-600 dark:text-cyan-300">Lo que hago</p>
                 <h3 className="font-display text-2xl font-extrabold tracking-tight text-slate-950 dark:text-white">
-                  Integrarme a un equipo frontend y seguir construyendo experiencia.
+                  Desarrollo interfaces web desde la estructura hasta los detalles de interacción.
                 </h3>
               </div>
             </div>
 
             <p className="text-muted text-base leading-8 sm:text-lg">
-              Tengo formación práctica en desarrollo frontend, creación de componentes reutilizables, consumo de APIs REST, manejo de estados de carga y error, navegación entre páginas y flujo de trabajo con Git y GitHub.
+              Trabajo con HTML, CSS, JavaScript, React y Tailwind CSS. También implemento diseños responsivos, componentes reutilizables, navegación entre páginas e integración con APIs REST. Para organizar y publicar mis proyectos uso Git, GitHub y Netlify.
             </p>
 
             <div className="mt-8 grid gap-3 sm:grid-cols-2">

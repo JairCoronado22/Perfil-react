@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Code2, Menu, X, ArrowUpRight } from 'lucide-react'
+import { Menu, X, ArrowUpRight } from 'lucide-react'
 import { navigation } from '../data/portfolio'
 import { useActiveSection } from '../hooks/useActiveSection'
 import { ThemeToggle } from './ThemeToggle'
@@ -33,7 +33,7 @@ export function Navbar({ theme, onToggleTheme }) {
       <div className="container-shell flex items-center gap-4">
         <a href="#inicio" className="group flex items-center gap-3" aria-label="Ir al inicio">
           <span className="grid size-11 place-items-center rounded-2xl bg-gradient-to-br from-brand-600 to-cyan-500 text-white shadow-lg shadow-brand-500/20 transition group-hover:-rotate-3 group-hover:scale-105">
-            <Code2 size={21} />
+            <span className="font-display text-sm font-extrabold tracking-[-0.08em]">JC</span>
           </span>
           <span className="hidden leading-tight sm:block">
             <strong className="font-display block text-sm font-extrabold text-slate-950 dark:text-white">Jair Coronado</strong>

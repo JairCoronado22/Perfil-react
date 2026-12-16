@@ -15,9 +15,20 @@ export function Projects() {
         <Reveal>
           <SectionHeading
             eyebrow="Proyectos seleccionados"
-            title="Trabajo aplicado en proyectos con objetivos y públicos distintos."
-            description="Una selección de sitios web e interfaces desarrollados para presentar servicios y facilitar el contacto con sus usuarios."
+            title="Sitios web para distintos profesionales y negocios."
+            description="Estos proyectos muestran diferentes alcances, desde páginas de presentación hasta sitios con varias rutas y elementos interactivos. Los montos son referencias aproximadas de desarrollo según el alcance mostrado."
           />
+        </Reveal>
+
+        <Reveal className="mt-8 grid gap-3 sm:grid-cols-2">
+          <div className="surface-panel rounded-2xl px-5 py-4">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Plazo de entrega</p>
+            <p className="mt-1 font-bold text-slate-950 dark:text-white">Máximo 3 días hábiles</p>
+          </div>
+          <div className="surface-panel rounded-2xl px-5 py-4">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Diseño personalizado</p>
+            <p className="mt-1 font-bold text-slate-950 dark:text-white">Profesional, infantil o según tu perfil</p>
+          </div>
         </Reveal>
 
         <div className="mt-14 grid gap-7">
@@ -38,8 +49,13 @@ export function Projects() {
                   <p className="text-muted mt-5 leading-7">{project.description}</p>
 
                   <div className="mt-5 rounded-2xl border border-soft bg-slate-900/[0.025] p-4 dark:bg-white/[0.03]">
-                    <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-slate-500 dark:text-slate-400">Mi participación</p>
+                    <p className="mb-1 text-xs font-bold uppercase tracking-[0.15em] text-slate-500 dark:text-slate-400">Trabajo realizado</p>
                     <p className="text-sm leading-6 text-slate-700 dark:text-slate-300">{project.contribution}</p>
+                  </div>
+
+                  <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-brand-400/20 bg-brand-50/60 px-4 py-3 dark:bg-brand-500/[0.08]">
+                    <span className="text-xs font-bold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Inversión referencial</span>
+                    <strong className="font-display text-lg font-extrabold text-brand-700 dark:text-cyan-300">{project.estimate}</strong>
                   </div>
 
                   <div className="mt-5 flex flex-wrap gap-2">
@@ -53,7 +69,7 @@ export function Projects() {
                       Vista rápida <Eye size={17} />
                     </button>
                     <a href={project.url} target="_blank" rel="noreferrer" className="surface-panel inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl px-5 text-sm font-bold text-slate-700 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600 dark:text-slate-200 dark:hover:text-cyan-300">
-                      Abrir proyecto <ExternalLink size={16} />
+                      Ver página <ExternalLink size={16} />
                     </a>
                   </div>
                 </div>
