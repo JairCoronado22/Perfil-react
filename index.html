@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portafolio de Jair Andre Coronado Melgarejo, desarrollador frontend junior especializado en React, TypeScript e interfaces web responsivas." />
     <meta name="author" content="Jair Andre Coronado Melgarejo" />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="theme-color" content="#f8fafc" />
     <script>
       (() => {
         const saved = localStorage.getItem('jair-portfolio-theme');
-        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          const dark = saved === 'dark';
         document.documentElement.classList.toggle('dark', dark);
       })();
     </script>

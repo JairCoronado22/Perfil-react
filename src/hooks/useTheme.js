@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
 
 const getInitialTheme = () => {
-  if (typeof window === 'undefined') return 'dark'
+  if (typeof window === 'undefined') return 'light'
 
   const saved = window.localStorage.getItem('jair-portfolio-theme')
   if (saved === 'light' || saved === 'dark') return saved
 
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return 'light'
 }
 
 export function useTheme() {
