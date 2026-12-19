@@ -20,14 +20,21 @@ export function Projects() {
           />
         </Reveal>
 
-        <Reveal className="mt-8 grid gap-3 sm:grid-cols-2">
+        <Reveal className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           <div className="surface-panel rounded-2xl px-5 py-4">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Plazo de entrega</p>
             <p className="mt-1 font-bold text-slate-950 dark:text-white">Máximo 3 días hábiles</p>
+            <p className="text-muted mt-1 text-sm leading-6">Coordinamos los detalles necesarios antes de comenzar el desarrollo.</p>
           </div>
           <div className="surface-panel rounded-2xl px-5 py-4">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Diseño personalizado</p>
             <p className="mt-1 font-bold text-slate-950 dark:text-white">Profesional, infantil o según tu perfil</p>
+            <p className="text-muted mt-1 text-sm leading-6">Ajustamos la apariencia y estructura a tus preferencias y actividad.</p>
+          </div>
+          <div className="surface-panel rounded-2xl px-5 py-4 sm:col-span-2 xl:col-span-1">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Dominio del sitio</p>
+            <p className="mt-1 font-bold text-slate-950 dark:text-white">.com o .pe se contrata por separado</p>
+            <p className="text-muted mt-1 text-sm leading-6">La publicación gratuita usa una dirección .netlify.app o .workers.dev.</p>
           </div>
         </Reveal>
 
